@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="navbar">
+      <nav>
+        <div class="logo">
+          <!-- <img src="image/logo.webp" alt=""> -->
+          <div class="outer">
+            <h4>C</h4>
+          </div>
+          <h3>Codename.com</h3>
+        </div>
+        <div class="search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input
+            class="search-input"
+            type="text"
+            placeholder="Try searching insight"
+          />
+        </div>
+        <div class="desktop-action">
+          <label for="toggle" class="label-1">
+            <span class="slider-1"></span>
+          </label>
+          <div class="plus-icon">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <aside class="sidebar-menu">
+      <div class="icon-rail">
+        <div class="icon-sidebar">
+          <span class="material-symbols-outlined">show_chart</span>
+        </div>
+        <div class="icon-sidebar">
+          <span class="material-symbols-outlined">schedule</span>
+        </div>
+        <div class="icon-sidebar activate">
+          <span class="material-symbols-outlined">dashboard</span>
+        </div>
+        <div class="icon-sidebar">
+          <span class="material-symbols-outlined">description</span>
+        </div>
+        <div class="icon-sidebar">
+          <span class="material-symbols-outlined">widgets</span>
+        </div>
+        <div class="icon-sidebar">
+          <span class="material-symbols-outlined">edit</span>
+        </div>
+
+        <div class="bottom-icons">
+          <div class="icon-sidebar">
+            <span class="material-symbols-outlined">chat</span>
+          </div>
+          <div class="icon-sidebar">
+            <span class="material-symbols-outlined">settings</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu">
+        <ul class="main-list">
+          <li class="starred">
+            <span class="material-symbols-outlined"> star </span>Starred
+          </li>
+          <li class="recent">
+            <i class="bi bi-arrow-counterclockwise"></i>Recent
+          </li>
+          <li class="bold">Sales list</li>
+          <li>Goals</li>
+
+          <li class="section-title">
+            Dashboard
+            <span class="plus">+</span>
+          </li>
+
+          <ul class="tree">
+            <li>Codename</li>
+
+            <li class="folder">
+              Shared with me
+              <ul>
+                <li>Cargo2go</li>
+                <li>Cloudz3r <span class="badge-sidebar">2</span></li>
+                <li>Idioma</li>
+                <li>Syllables</li>
+                <li>x-0b</li>
+              </ul>
+            </li>
+          </ul>
+
+          <li class="section-title">
+            Reports
+            <span class="plus">+</span>
+          </li>
+
+          <ul class="tree">
+            <li class="folder">
+              Share with me
+              <ul>
+                <li>Deals by user</li>
+                <li>Deal duration</li>
+              </ul>
+            </li>
+
+            <li class="folder">
+              My reports
+              <ul>
+                <li>Emails received</li>
+                <li>Deal duration</li>
+                <li class="red">New report</li>
+                <li>Analytics <span class="badge-sidebar">7</span></li>
+              </ul>
+            </li>
+          </ul>
+
+          <li class="manage">Manage folders</li>
+        </ul>
+      </div>
+    </aside>
+    <main class="dashboard-content">
+      <div class="dashboard-header">
+        <div class="users">
+          <div class="add-icon">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+          <div class="user-card user-card1">
+            <div class="icon">
+              <img src="image/customer5.jpg" alt="" />
+            </div>
+            <div class="name">
+              <h4>Armin A.</h4>
+            </div>
+          </div>
+          <div class="user-card user-card2">
+            <div class="icon">
+              <img src="image/customer5.jpg" alt="" />
+            </div>
+            <div class="name">
+              <h4>Armin A.</h4>
+            </div>
+          </div>
+          <div class="user-card user-card3">
+            <div class="icon">
+              <img src="image/customer5.jpg" alt="" />
+            </div>
+            <div class="name">
+              <h4>Armin A.</h4>
+            </div>
+          </div>
+          <div class="logo-icon-outer">
+            <div class="logo-icon-inner">
+              <h4>C</h4>
+            </div>
+          </div>
+        </div>
+        <div class="icons">
+          <div class="download-icon">
+            <span class="material-symbols-outlined download-icon">
+              download
+            </span>
+          </div>
+          <div class="upload-icon">
+            <span class="material-symbols-outlined"> upload </span>
+          </div>
+        </div>
+      </div>
+      <div class="setting-row">
+        <div>
+          <h3>New report</h3>
+        </div>
+        <div class="date-time">
+          <div class="time">
+            <label for="toggle" class="label-2">
+              <input type="checkbox" id="toggle" />
+              <span class="slider"></span>
+            </label>
+            <h4>Timeframe</h4>
+          </div>
+          <h4 class="date">
+            Sept 1-Nov 30,2023 <i class="bi bi-chevron-down"></i>
+          </h4>
+        </div>
+      </div>
+      <div class="info-row">
+        <div class="revenue">
+          <h3>Revenue</h3>
+          <div class="value-row">
+            <h2>$528,976<span>.82</span></h2>
+            <span class="up"><i class="bi bi-chevron-double-up"></i> 7.9%</span>
+            <span class="up">$27,335.09</span>
+          </div>
+
+          <p class="subtitle">vs prev $501,641.73 Jun 1-Aug 31,2023</p>
+        </div>
+        <div class="to-offer">
+          <div class="top-sales card">
+            <p>Top sales</p>
+            <h3>72</h3>
+            <div class="user1">
+              <div class="icon">
+                <img src="image/customer5.jpg" alt="" />
+              </div>
+              <div class="name">
+                <h4>Armin A.</h4>
+              </div>
+            </div>
+          </div>
+          <div class="best-deal card">
+            <div class="card-head">
+              <p>Best deal</p>
+              <span class="material-symbols-outlined"> star </span>
+            </div>
+            <h3>$42,300</h3>
+            <div class="card-info">
+              <p>Rolf Inc.</p>
+              <span class="material-symbols-outlined"> chevron_right </span>
+            </div>
+          </div>
+        </div>
+        <div class="overview">
+          <div class="deals overview-card">
+            <h3>Deals</h3>
+            <span>256</span>
+            <h4><i class="bi bi-chevron-double-down"></i> 5%</h4>
+          </div>
+          <div class="Value overview-card overview-card-active">
+            <h3>Value</h3>
+            <span>528k</span>
+            <h4><i class="bi bi-chevron-double-up"></i> 7.9%</h4>
+          </div>
+          <div class="win-rate overview-card">
+            <h3>Win-rate</h3>
+            <span>44%</span>
+            <h4><i class="bi bi-chevron-double-down"></i> 12%</h4>
+          </div>
+        </div>
+      </div>
+      <div class="states-row">
+        <div class="cards">
+          <div class="state-card state-card1">
+            <div class="icon-side">
+              <img src="image/customer5.jpg" alt="" />
+              <h4>$209,633</h4>
+            </div>
+            <div class="numbers">
+              <h4>39.63%</h4>
+            </div>
+          </div>
+          <div class="state-card state-card2">
+            <div class="icon-side">
+              <img src="image/customer5.jpg" alt="" />
+              <h4>$156,841</h4>
+            </div>
+            <div class="numbers">
+              <h4>29.65%</h4>
+            </div>
+          </div>
+          <div class="state-card state-card3">
+            <div class="icon-side">
+              <img src="image/customer5.jpg" alt="" />
+              <h4>$117,114</h4>
+            </div>
+            <div class="numbers">
+              <h4>22.14%</h4>
+            </div>
+          </div>
+          <div class="logo-card">
+            <div class="icon-side">
+              <img src="image/logo.webp" alt="" />
+              <h4>$45,386</h4>
+            </div>
+            <div class="numbers">
+              <h4>8.58%</h4>
+            </div>
+          </div>
+        </div>
+        <button>Details</button>
+      </div>
+      <div class="chart-section">
+        <div class="chart-left">
+          <div class="card1">
+            <div class="heading">
+              <div class="heading-left">
+                <span class="material-symbols-outlined"> sort </span>
+                <i class="bi bi-chevron-down"></i>
+              </div>
+              <div class="heading-side">
+                <p>Filter</p>
+                <span class="material-symbols-outlined"> filter_list </span>
+              </div>
+            </div>
+            <div class="plateforms">
+              <div class="plateform">
+                <img src="image/dribble.png" alt="" />
+                <h3>Dribble</h3>
+                <p class="plateform-value">$227,459</p>
+                <div class="plateform-perc">
+                  <p>43%</p>
+                </div>
+              </div>
+              <div class="plateform">
+                <img src="image/instagram.png" alt="" />
+                <h3>Instagram</h3>
+                <p class="plateform-value">$142,823</p>
+                <div class="plateform-perc">
+                  <p>27%</p>
+                </div>
+              </div>
+              <div class="plateform">
+                <img src="image/behance.png" alt="" />
+                <h3>Behance</h3>
+                <p class="plateform-value">$89,935</p>
+                <div class="plateform-perc">
+                  <p>11%</p>
+                </div>
+              </div>
+              <div class="plateform">
+                <img src="image/search.png" alt="" />
+                <h3>Google</h3>
+                <p class="plateform-value">$37,028</p>
+                <div class="plateform-perc">
+                  <p>7%</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card2">
+            <div class="heading">
+              <div class="heading-left">
+                <span class="material-symbols-outlined"> sort </span>
+                <i class="bi bi-chevron-down"></i>
+              </div>
+              <div class="heading-side">
+                <p>Filter</p>
+                <span class="material-symbols-outlined"> filter_list </span>
+              </div>
+            </div>
+            <div class="content-section">
+              <div class="bars">
+                <div class="bar1 bar">
+                  <img src="image/behance.png" alt="" />
+                </div>
+                <div class="bar2 bar">
+                  <img src="image/dribble.png" alt="" />
+                </div>
+                <div class="bar3 bar">
+                  <img src="image/search.png" alt="" />
+                </div>
+                <div class="bar4 bar">
+                  <img src="image/instagram.png" alt="" />
+                </div>
+                <div class="bar5 bar">
+                  <img src="image/bag.webp" alt="" />
+                </div>
+              </div>
+              <div class="category-part">
+                <h4>Deal amount</h4>
+                <p>by referror category <i class="bi bi-chevron-down"></i></p>
+              </div>
+            </div>
+          </div>
+          <div class="card3">
+            <div class="card3-header">
+              <div class="logo-section">
+                <img src="image/dribble.png" alt="" />
+                <div>
+                  <h4>Plateform Value</h4>
+                  <h3>Dribble</h3>
+                </div>
+              </div>
+              <div class="tags">
+                <div class="tag tag1">Revenue</div>
+                <div class="tag">Leads</div>
+                <div class="tag">W/L</div>
+              </div>
+            </div>
+            <div class="card3-body">
+              <div class="card3-avg">
+                <div class="side">
+                  <h3>Average monthly</h3>
+                </div>
+                <div class="summary">
+                  <div>
+                    <h4>Revenue</h4>
+                    <p>$18552</p>
+                  </div>
+                  <div>
+                    <h4>Leads</h4>
+                    <p>373 <span>97/276</span></p>
+                  </div>
+                  <div>
+                    <h4>Win/lose</h4>
+                    <p>16% <span>51/318</span></p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card3-bars">
+                <div class="bar-group bar-group-1">
+                  <span class="bar-value">$6,901</span>
+                  <div class="bar-container">
+                    <div class="bar-1 card3-bar">
+                      <img src="image/customer5.jpg" alt="" />
+                    </div>
+                    <div class="bar-2 card3-bar">
+                      <img src="image/customer5.jpg" alt="" />
+                    </div>
+                    <div class="bar-3 card3-bar active">
+                      <img src="image/customer5.jpg" alt="" />
+                    </div>
+                  </div>
+                  <p>Sep</p>
+                </div>
+                <div class="bar-group bar-group-2">
+                  <span class="bar-value">$9,288</span>
+                  <div class="bar-container">
+                    <div class="bar-4 card3-bar">
+                      <img src="image/customer5.jpg" alt="" />
+                    </div>
+                    <div class="bar-5 card3-bar">
+                      <img src="image/customer5.jpg" alt="" />
+                    </div>
+                    <div class="bar-6 card3-bar active">
+                      <img src="image/customer5.jpg" alt="" />
+                    </div>
+                  </div>
+                  <p>Nov</p>
+                </div>
+                <div class="bar-group bar-group-3">
+                  <span class="bar-value">$9,288</span>
+                  <div class="bar-container">
+                    <div class="bar-8 card3-bar">
+                      <img src="image/customer5.jpg" alt="" />
+                    </div>
+                    <div class="bar-9 card3-bar">
+                      <img src="image/customer5.jpg" alt="" />
+                    </div>
+                    <div class="bar-10 card3-bar active">
+                      <img src="image/customer5.jpg" alt="" />
+                    </div>
+                  </div>
+                  <p>Nov</p>
+                </div>
+              </div>
+              <div class="card3-marking">
+                <p>$14,500</p>
+                <p>$11,000</p>
+                <p>$7,500</p>
+                <p>$4,000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="chart-right">
+          <div class="table-section">
+            <div class="stats-header">
+              <span>Sales</span>
+              <span>Revenue</span>
+              <span>Leads</span>
+              <span>KPI</span>
+              <span>W/L</span>
+            </div>
+            <div class="stats-row">
+              <div class="user1">
+                <img src="image/customer5.jpg" alt="" />
+                <span class="name">Armin A.</span>
+              </div>
+
+              <span class="revenue">$209,633</span>
+              <span class="leads">
+                <p class="lead1">41</p>
+                <p class="lead2">118</p>
+              </span>
+              <span class="kpi">0.84</span>
+
+              <div class="wl">
+                <span>31%</span>
+                <span class="badge1">12</span>
+                <span class="badge2">29</span>
+              </div>
+            </div>
+            <div class="active-row">
+              <div class="stats-row stats-row-2">
+                <div class="user1">
+                  <img src="image/customer5.jpg" alt="" />
+                  <span class="name">Mikosa A.</span>
+                </div>
+
+                <span class="revenue">$156,841</span>
+                <span class="leads">
+                  <p class="lead1">54</p>
+                  <p class="lead2">108</p>
+                </span>
+                <span class="kpi">0.89</span>
+
+                <div class="wl">
+                  <span>39%</span>
+                  <span class="badge1">21</span>
+                  <span class="badge2">33</span>
+                  <div class="up-icon"><i class="bi bi-chevron-up"></i></div>
+                </div>
+              </div>
+              <!-- graph section -->
+              <div class="graph-section">
+                <div class="brand-section">
+                  <div class="badges">
+                    <div class="top">Top sales 💪</div>
+                    <div class="top">Sales streak 🔥</div>
+                    <div class="top">Top review 👍</div>
+                  </div>
+                  <div class="brands">
+                    <h3>Work with platforms</h3>
+                    <div class="brands-cards">
+                      <div class="brand-card-section-1">
+                        <div class="social">
+                          <img src="image/dribble.png" alt="" />
+                          <h3>Dribble</h3>
+                        </div>
+                        <h4>45.3% <span>$71,048</span></h4>
+                      </div>
+                      <div class="brand-card-section-2">
+                        <div class="brand-card-1">
+                          <div class="card-left">
+                            <div class="social">
+                              <img src="image/instagram.png" alt="" />
+                              <h3>Instagram</h3>
+                            </div>
+                            <h4>28.1%<span>$44,072</span></h4>
+                          </div>
+                          <div class="card-right">
+                            <div class="card-up">
+                              <div class="social">
+                                <img src="image/search.png" alt="" />
+                                <h3>Google</h3>
+                              </div>
+                              <h4>14.1%<span>$22,114</span></h4>
+                            </div>
+                            <div class="card-down">
+                              <h4>5.4% <span>$8.54</span></h4>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="brand-card-2">
+                          <div class="other">
+                            <span class="material-symbols-outlined"> box </span>
+                            <h4>Other</h4>
+                          </div>
+                          <h4>7.1% <span>$11.35</span></h4>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="graph-only">
+                  <img src="image/graph-only.png" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="stats-row">
+              <div class="user1">
+                <img src="image/customer5.jpg" alt="" />
+                <span class="name">Armin A.</span>
+              </div>
+
+              <span class="revenue">$209,633</span>
+              <span class="leads">
+                <p class="lead1">54</p>
+                <p class="lead2">108</p>
+              </span>
+              <span class="kpi">0.84</span>
+
+              <div class="wl">
+                <span>31%</span>
+                <span class="badge1">12</span>
+                <span class="badge2">29</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
